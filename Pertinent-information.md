@@ -33,7 +33,7 @@ Display     :   shows the user what the current time is ,In the most basic terms
                 In modern clocks, the mechanical components may be replaced by wires and electrical currents. There are more possible configurations 
                 than we could ever cover, so let’s take a closer look at one particular type of clock.
 
-A Look Inside An Analog Clock : 
+**A Look Inside An Analog Clock : **
 
 Let’s look at how pendulum clocks work according to the three-part breakdown (timekeeping mechanism, energy source, and display) we used above.
 
