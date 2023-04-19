@@ -19,3 +19,63 @@ https://youtu.be/gM1UZuv43u4
 
 
 
+
+COMPONENTS OF ANALOG CLOCK:
+
+Every clock needs three fundamental parts:
+Timekeeping :   mechanism: a way to keep accurate track of the passage of time.
+Energy      :   source: a way to provide energy for the motion of the other various components.
+Display     :   shows the user what the current time is ,In the most basic terms, a clock is a device that uses energy to display time, regulated by a 
+                timekeeping mechanism. Consider a sand-filled hourglass – a very simple analog clock. Its energy source is the pull of gravity, its 
+                display is the amount of sand held in each half, and its timekeeping mechanism is the relatively constant rate at which sand flows 
+                through the narrow opening between the two halves. In more sophisticated analog clocks, the three fundamental parts are connected via 
+                gears, pulleys, and other mechanical systems.
+                In modern clocks, the mechanical components may be replaced by wires and electrical currents. There are more possible configurations 
+                than we could ever cover, so let’s take a closer look at one particular type of clock.
+
+A Look Inside An Analog Clock : 
+
+Let’s look at how pendulum clocks work according to the three-part breakdown (timekeeping mechanism, energy source, and display) we used above.
+
+Energy Source: Like an hourglass, the first pendulum clocks used gravity to generate energy through a system of weights hanging from pulleys. Turning a 
+               key would “wind” the clock, lifting the weights and storing potential energy by holding the weights up against gravity.
+
+Timekeeping Mechanism: A pendulum and a component called an escapement regulate the rate at which energy from the weights is released. The escapement 
+                       includes a notched wheel that ensures it can only move in discrete steps, or “ticks.”
+                       Each completed swing of the pendulum releases one tick on the escapement, which in turn allows the weights to drop a tiny bit.
+
+Display  : The hands of the clock are connected via gear train to the rest of the mechanism.
+           When the escapement releases one tick of energy, the gears turn and the hands move the correct amount.
+           If you assume a one-second pendulum swing, which was common in later designs, every tick ends up moving the seconds hand exactly 1/60th of 
+           the way around the clock face.
+           In the simplest terms: energy is stored using raised weights, then released at a precise rate by timekeeping pendulum mechanism, which turns 
+           the hands of the display to show the current time.
+
+       ![th](https://user-images.githubusercontent.com/130697216/232993850-c788e26d-38de-45e3-aeff-98a28d843436.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
