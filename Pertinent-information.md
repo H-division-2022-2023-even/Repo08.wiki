@@ -51,8 +51,7 @@ Display  : The hands of the clock are connected via gear train to the rest of th
            In the simplest terms: energy is stored using raised weights, then released at a precise rate by timekeeping pendulum mechanism, which turns 
            the hands of the display to show the current time.
 
-       ![th](https://user-images.githubusercontent.com/130697216/232993850-c788e26d-38de-45e3-aeff-98a28d843436.jpg)
-
+https://cdn.britannica.com/09/99009-004-60FDB184/Components-clock.jpg
 
 
 
