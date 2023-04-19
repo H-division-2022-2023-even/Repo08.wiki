@@ -20,7 +20,7 @@ https://youtu.be/gM1UZuv43u4
 
 
 
-COMPONENTS OF ANALOG CLOCK:
+**COMPONENTS OF ANALOG CLOCK:**
 
 Every clock needs three fundamental parts:
 Timekeeping :   mechanism: a way to keep accurate track of the passage of time.
