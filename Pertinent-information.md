@@ -52,6 +52,7 @@ Display  : The hands of the clock are connected via gear train to the rest of th
            the hands of the display to show the current time.
 
 https://cdn.britannica.com/09/99009-004-60FDB184/Components-clock.jpg
+
 https://youtu.be/9_QsCLYs2mY
 
 
