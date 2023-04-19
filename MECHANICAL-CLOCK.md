@@ -6,7 +6,7 @@ A mechanical clock is a device that uses a series of gears and other mechanical 
 
 
 
- ## LINK: https://youtu.be/QDFqsjoFFxo
+ ## LINK : https://youtu.be/QDFqsjoFFxo
 
 
 
