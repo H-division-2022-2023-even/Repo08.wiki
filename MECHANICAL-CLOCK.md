@@ -2,7 +2,8 @@
 
 ![steampunk gears cogs engine vintage machine clock](https://user-images.githubusercontent.com/130636648/233148825-19f9e92d-99f2-4a43-8527-08eb76ade971.jpg)
 
-![image](https://user-images.githubusercontent.com/130636648/233149346-5c8b9781-ac9b-45f7-818a-cc4cc41e859b.png)
+A mechanical clock is a device that uses a series of gears and other mechanical components to keep time. The clock's mechanism consists of a pendulum or balance wheel that oscillates at a constant rate, controlling the movement of the gears that drive the clock's hands. The mechanical clock was invented in the 14th century and became widely used in the following centuries, helping to revolutionize timekeeping and allowing for more accurate and consistent time measurements. Today, mechanical clocks are prized for their beauty and craftsmanship, and many antique examples are highly sought after by collectors. Despite the advent of digital and electronic clocks, the mechanical clock remains a timeless symbol of human ingenuity and technical skill.
+
 
 
 https://youtu.be/QDFqsjoFFxo
