@@ -1,0 +1,3 @@
+# objectives 
+## Aestetics
+durablities
