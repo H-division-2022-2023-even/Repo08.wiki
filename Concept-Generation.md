@@ -1,7 +1,7 @@
 # List of functions
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+
+
 
 ## C : Morphological Chart
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
