@@ -1,4 +1,18 @@
-# List of functions
+## A : List of functions
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Activity 1
+--
+TEAM 08 | Functions from User Perspective
+1 | Display two country time.
+2 | alaram system
+3 | night mode
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 
@@ -20,3 +34,6 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 <!--EndFragment-->
 </body>
 </html>
+
+## D,Concept Generation
+
